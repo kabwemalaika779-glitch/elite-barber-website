@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>My Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="nav">
+
+<div class="logo">
+
+<img src="images/logo-icon1.png.png" class="logo-icon">
+
+<div class="logo-text">
+<span class="elite">Elite</span>
+<span class="barber">Web Studio</span>
+</div>
+
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="portfolio.html">Portfolio</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero reveal">
+
+<div class="hero-text">
+
+<h1>Hi, I'm Daniel</h1>
+
+<p>
+Web Developer helping barbers, salons and small
+businesses build professional websites.
+</p>
+
+<a href="https://wa.me/260977304535" class="btn">
+Hire Me
+</a>
+
+</div>
+
+</section>
+
+<section class="projects" id="projects">
+
+    <h2>My Projects</h2>
+
+    <div class="project-grid">
+
+        <div class="project-card">
+
+            <h3>Elite Barber Shop</h3>
+
+            <p>Modern barber website with booking and pricing.</p>
+
+            <a href="index.html" class="btn">View Project</a>
+
+        </div>
+
+        <div class="project-card">
+
+            <h3>Restaurant Website</h3>
+
+            <p>Luxury restaurant website with menu and gallery.</p>
+
+            <a href="restaurant.html" class="btn">View Project</a>
+
+        </div>
+
+        <div class="project-card">
+
+            <h3>Elite Taxi Services (ETS)</h3>
+
+            <p>Taxi booking website with pricing and services.</p>
+
+            <a href="taxi.html" class="btn">View Project</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="pricing reveal">
+
+<h2>About Me</h2>
+
+<p>
+I am a beginner web developer building modern
+websites for small businesses like barbers,
+salons and shops.
+</p>
+
+<p>
+Based in Zambia — available to work with local
+businesses and online clients.
+</p>
+
+<p>
+My goal is to help businesses look professional online.
+</p>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact reveal">
+
+<h2>Hire Me</h2>
+
+<p>WhatsApp: 0977304535</p>
+
+<p>
+Available to build websites for:
+Barbers • Salons • Shops • Small Businesses
+</p>
+
+</section>
+
+<script>
+
+function revealOnScroll() {
+
+let reveals = document.querySelectorAll(".reveal");
+
+for (let i = 0; i < reveals.length; i++) {
+
+let windowHeight = window.innerHeight;
+
+let elementTop = reveals[i].getBoundingClientRect().top;
+
+let elementVisible = 100;
+
+if (elementTop < windowHeight - elementVisible) {
+
+reveals[i].classList.add("active");
+
+}
+
+}
+
+}
+
+window.addEventListener("scroll", revealOnScroll);
+
+</script>
+
+</body>
+
+</html>

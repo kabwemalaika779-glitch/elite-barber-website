@@ -361,3 +361,801 @@ h2 {
 p {
     margin-bottom: 10px;
 }
+.project-img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+
+    box-shadow: 0 10px 20px rgba(0,0,0,2);
+}
+.hero-text h1 {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   LUXURY RESTAURANT HERO
+========================= */
+
+.restaurant-hero {
+    height: 100vh;
+    background: url("images/restaurant.jpg.jpg") center/cover no-repeat;
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+html {
+    scroll-behavior: smooth;
+}
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+.hero-overlay h1 {
+    font-size: 60px;
+    margin-bottom: 10px;
+    color: white;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.hero-overlay p {
+    font-size: 18px;
+    opacity: 0.9;
+    color: white;
+}
+
+.hero-overlay {
+    background: rgba(0,0,0,0.65);
+}
+.hero-overlay .btn {
+    background: white;
+    color: black;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.hero-overlay .btn:hover {
+    background: gold;
+    color: black;
+}
+
+.restaurant .nav {
+    position: sticky;
+    top: 0;
+
+    width: 100%;
+
+    background: rgba(0,0,0,0.7);
+
+    backdrop-filter: blur(6px);
+
+    z-index: 1000;
+}
+
+.restaurant-hero {
+    margin-bottom: 0;
+}
+
+.services {
+    padding-top: 80px;
+}
+/* =========================
+   PREMIUM MENU SECTION
+========================= */
+
+.menu-section {
+    padding: 80px 50px;
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+.menu-section h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.menu-card {
+    background: #1e1e1e;
+    border-radius: 15px;
+    overflow: hidden;
+
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-10px);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.menu-card h3 {
+    margin-top: 15px;
+}
+
+.menu-card p {
+    padding: 0 15px 20px;
+    opacity: 0.8;
+}
+.stars {
+    color: gold;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+/* =========================
+   GALLERY SECTION
+========================= */
+
+.gallery-grid img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+
+    border-radius: 15px;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.05);
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.gallery-section {
+    padding: 90px 50px;
+    background: #f5f5f5;
+
+    border-top: 1px solid #ddd;
+}
+
+@media (max-width: 768px) {
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+    
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* CONTACT SECTION */
+
+.contact-section {
+    padding: 80px 50px;
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+.contact-section h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.contact-info {
+    margin-top: 20px;
+}
+
+.contact-info ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.contact-info li {
+    margin: 5px 0;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #000;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+.contact-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.contact-icon {
+    width: 28px;
+    height: 28px;
+}
+/* MOBILE NAVBAR */
+
+.menu-toggle {
+    display: none;
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+/* MOBILE VIEW */
+
+@media (max-width: 768px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 70px;
+        right: 0;
+
+        background: rgba(0,0,0,0.9);
+
+        flex-direction: column;
+
+        width: 200px;
+
+        display: none;
+        padding: 20px;
+    }
+
+    .nav-links a {
+        margin: 10px 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+}
+
+/* =========================
+   TAXI THEME (ETS)
+========================= */
+
+.taxi {
+    background: #fff;
+}
+
+/* NAVBAR */
+.taxi .nav {
+    background: #111;
+    border-bottom: 3px solid #f5c400;
+}
+
+/* LOGO */
+.taxi .elite {
+    color: #f5c400;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.taxi .barber {
+    color: white;
+}
+
+/* HERO */
+.taxi-hero {
+    height: 100vh;
+    background: url("images/taxi.jpg.jpg") center/cover no-repeat;
+    position: relative;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: rgba(0,0,0,0.6);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: white;
+}
+
+.hero-overlay h1 {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.hero-overlay p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+.taxi .btn {
+    background: #f5c400;
+    color: black;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.taxi .btn:hover {
+    background: #ffd84d;
+    transform: scale(1.05);
+}
+
+/* =========================
+   TAXI SERVICES SECTION
+========================= */
+
+.services {
+    padding: 80px 50px;
+    text-align: center;
+    background: #f9f9f9;
+}
+
+.services h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 15px rgb(88, 88, 88);
+
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+
+    box-shadow: 
+        0 15px 35px rgba(0,0,0,0.3),
+        0 0 15px rgba(245,196,0,0.6);
+}
+
+.service-card img {
+    width: 60px;
+    margin-bottom: 10px;
+}
+/* =========================
+   VEHICLES SECTION
+========================= */
+
+.vehicles {
+    padding: 80px 50px;
+    text-align: center;
+    background: #fff;
+}
+
+.vehicles h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.vehicle-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.vehicle-card {
+    background: #f9f9f9;
+    border-radius: 15px;
+    overflow: hidden;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+
+    transition: 0.3s;
+}
+
+.vehicle-card:hover {
+    transform: translateY(-10px);
+
+    box-shadow: 
+        0 15px 35px rgba(0,0,0,0.3),
+        0 0 15px rgba(245,196,0,0.6);
+}
+
+.vehicle-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.vehicle-card h3 {
+    margin-top: 10px;
+}
+
+.vehicle-card p {
+    padding: 0 10px 20px;
+    opacity: 0.7;
+}
+
+/* =========================
+   PREMIUM PRICING SECTION
+========================= */
+
+.pricing {
+    padding: 80px 50px;
+    text-align: center;
+    background: #111; /* black background */
+}
+
+.pricing h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: white;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* PRICE CARDS */
+
+.price-card {
+    background: black;
+    padding: 30px;
+    border-radius: 15px;
+
+    border: 2px solid #f5c400;
+
+    color: white;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+
+    transition: 0.3s;
+}
+
+.price-card:hover {
+    transform: translateY(-10px);
+
+    box-shadow: 
+        0 15px 35px rgba(0,0,0,0.5),
+        0 0 18px rgba(245,196,0,0.7);
+}
+
+/* PRICE TEXT */
+
+.price {
+    font-size: 32px;
+    font-weight: bold;
+    color: #f5c400;
+    margin: 15px 0;
+}
+/* =========================
+   PREMIUM PRICING SECTION
+========================= */
+
+.pricing {
+    padding: 80px 50px;
+    text-align: center;
+    background: #111;
+}
+
+.pricing h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: white;
+}
+
+.pricing-grid {
+    display: flex;
+    justify-content: center; /* THIS centers the cards */
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* PRICE CARDS */
+
+.price-card {
+    background: black;
+    padding: 30px;
+    border-radius: 15px;
+
+    border: 2px solid #f5c400;
+
+    color: white;
+
+    width: 260px;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+
+    transition: 0.3s;
+}
+
+.price-card:hover {
+    transform: translateY(-10px);
+}
+
+.price {
+    font-size: 32px;
+    font-weight: bold;
+    color: #f5c400;
+    margin: 15px 0;
+}
+
+/* =========================
+   BOOKING SECTION
+========================= */
+
+.booking {
+    padding: 80px 50px;
+    text-align: center;
+    background: #f5f5f5;
+}
+
+.booking h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.booking-buttons {
+    margin: 25px 0;
+}
+
+/* CALL BUTTON */
+
+.call-btn {
+    background: black;
+    color: white;
+
+    padding: 12px 25px;
+    border-radius: 30px;
+
+    text-decoration: none;
+
+    margin-right: 10px;
+
+    transition: 0.3s;
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp-btn {
+    background: #f5c400;
+    color: black;
+
+    padding: 12px 25px;
+    border-radius: 30px;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.call-btn:hover,
+.whatsapp-btn:hover {
+    transform: scale(1.05);
+}
+
+.contact-info {
+    margin-top: 20px;
+    opacity: 0.8;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background: #111;
+    color: white;
+
+    text-align: center;
+
+    padding: 40px 20px;
+}
+
+.footer h3 {
+    color: #f5c400;
+    margin-bottom: 10px;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+
+    margin: 0 10px;
+
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #f5c400;
+}
+
+.copyright {
+    font-size: 14px;
+    opacity: 0.7;
+}
+/* =========================
+   MOBILE OPTIMIZATION
+========================= */
+
+@media (max-width: 768px) {
+
+    /* NAVBAR */
+
+    .nav-links {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    /* HERO TEXT */
+
+    .hero-overlay h1 {
+        font-size: 34px;
+    }
+
+    .hero-overlay p {
+        font-size: 16px;
+    }
+
+    /* SERVICES */
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* VEHICLES */
+
+    .vehicle-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* PRICING */
+
+    .pricing-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* BUTTONS */
+
+    .booking-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+}
+
+/* =========================
+   SCROLL ANIMATION
+========================= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: 0.6s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ACTIVE NAV LINK */
+
+.nav-links a.active {
+    color: #f5c400;
+    border-bottom: 2px solid #f5c400;
+    padding-bottom: 5px;
+}
+/* =========================
+   PORTFOLIO PROJECTS
+========================= */
+
+.projects {
+    padding: 80px 50px;
+    text-align: center;
+}
+
+.projects h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.project-card h3 {
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    opacity: 0.7;
+    margin-bottom: 15px;
+}
+
+/* BUTTON (if not already styled) */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #f5c400;
+    color: black;
+}
+@media (max-width: 768px) {
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

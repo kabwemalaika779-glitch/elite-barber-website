@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Elite Taxi Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="taxi">
+
+<header class="nav">
+
+    <div class="logo">
+
+        <span class="elite">Elite</span>
+        <span class="barber">Taxi Services</span>
+
+    </div>
+
+    <nav class="nav-links">
+
+    <a href="#services">Services</a>
+    <a href="#vehicles">Vehicles</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#booking">Booking</a>
+
+</nav>
+
+</header>
+
+<!-- HERO -->
+<section class="taxi-hero">
+
+    <div class="hero-overlay">
+
+        <h1>Fast & Reliable Taxi Services</h1>
+
+        <p>Elite Taxi Services (ETS) — Safe rides anytime, anywhere.</p>
+
+        <a href="https://wa.me/260970000000" class="btn">
+            Book a Ride
+        </a>
+
+    </div>
+
+</section>
+
+<section id="services" class="services reveal">
+
+    <h2>Our Services</h2>
+
+    <div class="service-grid">
+
+        <div class="service-card">
+            <img src="images/city.png.png">
+            <h3>City Rides</h3>
+            <p>Fast and affordable rides around the city.</p>
+        </div>
+
+        <div class="service-card">
+            <img src="images/airport.png.png">
+            <h3>Airport Transfers</h3>
+            <p>Comfortable rides to and from the airport.</p>
+        </div>
+
+        <div class="service-card">
+            <img src="images/delivery.png.png">
+            <h3>Parcel Delivery</h3>
+            <p>Safe and quick package delivery service.</p>
+        </div>
+
+        <div class="service-card">
+            <img src="images/corporate.png.png">
+            <h3>Corporate Transport</h3>
+            <p>Reliable transport for business clients.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="vehicles" class="vehicles reveal">
+
+    <h2>Our Vehicles</h2>
+
+    <div class="vehicle-grid">
+
+        <div class="vehicle-card">
+            <img src="images/sedan.jpg">
+            <h3>Standard Car</h3>
+            <p>Comfortable and affordable rides.</p>
+        </div>
+
+        <div class="vehicle-card">
+            <img src="images/suv.webp">
+            <h3>SUV</h3>
+            <p>Spacious rides for families or groups.</p>
+        </div>
+
+        <div class="vehicle-card">
+            <img src="images/minibus.jpg.jpg">
+            <h3>Minibus</h3>
+            <p>Perfect for group transport and events.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="pricing" class="pricing reveal">
+
+    <h2>Our Pricing</h2>
+
+    <div class="pricing-grid">
+
+        <div class="price-card">
+            <h3>City Ride</h3>
+            <p class="price">K50</p>
+            <p>Anywhere within the city</p>
+        </div>
+
+        <div class="price-card">
+            <h3>Airport Transfer</h3>
+            <p class="price">K200</p>
+            <p>Safe rides to and from airport</p>
+        </div>
+
+        <div class="price-card">
+            <h3>Hourly Hire</h3>
+            <p class="price">K150/hr</p>
+            <p>Driver stays with you per hour</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="booking" class="booking reveal">
+
+    <h2>Book a Ride Now</h2>
+
+    <p>Call us or message us on WhatsApp anytime.</p>
+
+    <div class="booking-buttons">
+
+        <a href="tel:+260970000000" class="call-btn">
+            📞 Call Now
+        </a>
+
+        <a href="https://wa.me/260970000000" class="whatsapp-btn">
+            💬 WhatsApp Us
+        </a>
+
+    </div>
+
+    <div class="contact-info">
+
+        <p><strong>Phone:</strong> +260 970 000 000</p>
+
+        <p><strong>Location:</strong> Lusaka, Zambia</p>
+
+        <p><strong>Hours:</strong> Open 24/7</p>
+
+    </div>
+
+</section>
+
+<footer class="footer reveal">
+
+    <h3>Elite Taxi Services (ETS)</h3>
+
+    <p>Fast, Safe & Reliable Transport Services</p>
+
+    <div class="footer-links">
+
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">Pricing</a>
+        <a href="#">Contact</a>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 Elite Taxi Services. All rights reserved.
+    </p>
+
+</footer>
+
+<script>
+
+window.addEventListener("scroll", function() {
+
+    const reveals = document.querySelectorAll(".reveal");
+
+    for (let i = 0; i < reveals.length; i++) {
+
+        const windowHeight = window.innerHeight;
+
+        const revealTop = reveals[i].getBoundingClientRect().top;
+
+        const revealPoint = 100;
+
+        if (revealTop < windowHeight - revealPoint) {
+
+            reveals[i].classList.add("active");
+
+        }
+
+    }
+
+});
+
+</script>
+
+<script>
+
+const sections = document.querySelectorAll("section");
+const navLinks = document.querySelectorAll(".nav-links a");
+
+window.addEventListener("scroll", () => {
+
+    let current = "";
+
+    sections.forEach(section => {
+
+        const sectionTop = section.offsetTop;
+
+        if (pageYOffset >= sectionTop - 80) {
+            current = section.getAttribute("id");
+        }
+
+    });
+
+    navLinks.forEach(link => {
+
+        link.classList.remove("active");
+
+        if (link.getAttribute("href") === "#" + current) {
+            link.classList.add("active");
+        }
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
